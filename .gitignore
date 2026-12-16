@@ -1,0 +1,4 @@
+/.lake
+/lean/Certs/TaoC96/*.tmp
+__pycache__/
+*.pyc
