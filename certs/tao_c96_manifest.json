@@ -1,0 +1,51 @@
+{
+ "generated_by": "scripts/tao_c96_gen_lean.py",
+ "source_repo": "https://github.com/xccElephant/caccetta-haggkvist-f6 @ f6cbb245adda7101940937bdcf5422ffec372cb7",
+ "sources": {
+  "ckls": "35a64c128c5b86588e79cc19e5402bf845b8f9cc0513e2128da04273b5a90106",
+  "css": "8aa4f9764e6f0233e728aff9900c9e261a944b6c189abc26fd9b959b8a55f5bc"
+ },
+ "ckls": {
+  "tag": "ckls",
+  "c": [
+   677,
+   2000
+  ],
+  "beta": [
+   1077,
+   1250
+  ],
+  "DL": 1000000,
+  "D": 1000000000000,
+  "outRegB_len": 1429,
+  "linF6_len": 4549,
+  "linF5_len": 699,
+  "g2_len": 236,
+  "g3_len": 6,
+  "n_blocks": 43
+ },
+ "css": {
+  "tag": "css",
+  "c": [
+   3387,
+   10000
+  ],
+  "beta": [
+   1,
+   1
+  ],
+  "DL": 1000000,
+  "D": 1000000000000,
+  "outRegB_len": 1429,
+  "linF6_len": 4549,
+  "linF5_len": 699,
+  "g2_len": 236,
+  "g3_len": 6,
+  "n_blocks": 43
+ },
+ "sha256_outputs": {
+  "Data.lean": "eb2d7bbb12d2293ccfbdad4b1d602cdf7d04f2a3c9d7b5a61aafef51c960b1b7",
+  "CertChecks.lean": "98a517d55f224cadd41738b08909f231dc296403f7c7e14b6e174bd165f44817",
+  "Theorems.lean": "69d8c9c66176e5771fbdef44045c3e626c21cbcbf52883306d7afff07c8a4353"
+ }
+}
